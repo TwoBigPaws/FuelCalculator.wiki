@@ -9,6 +9,7 @@ http://groeneweg.info/fuel-buddy/
 http://iracingtools.com/ifuel-live/
 
 Some interesting open thinking about putting a strategy together (especially in the vein of a multi-stop strategy)
+
 https://alvinnieves.wordpress.com/2012/10/20/determining-race-strategy-part-i/
 https://alvinnieves.wordpress.com/2012/10/28/determining-race-strategy-part-ii/
 https://alvinnieves.wordpress.com/2013/01/15/determining-race-strategy-part-iii/
