@@ -24,6 +24,8 @@ https://docs.google.com/spreadsheets/d/1UoTaZDAdLeXha8nqwhPqGkMtbCmpSuw9t3pzTFDZ
 A bit more complex looking
 https://docs.google.com/spreadsheets/d/1KebDhvNxJdlF0BZeZEJa-sQxti4cK2fihLu4gxb87yc/edit#gid=995071887
 
+A 'Browser based' calculator
+http://ir-apps.kutu.ru/#/
 
 
 Also...check out THIS for a race analyzer :D
