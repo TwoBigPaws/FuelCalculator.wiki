@@ -26,6 +26,7 @@ https://docs.google.com/spreadsheets/d/1KebDhvNxJdlF0BZeZEJa-sQxti4cK2fihLu4gxb8
 
 A 'Browser based' calculator
 http://ir-apps.kutu.ru/#/
+http://ir-apps.kutu.ru/fuel-calc/#/
 
 
 Also...check out THIS for a race analyzer :D
