@@ -4,9 +4,9 @@ Fuel Calculators (I'm thinking to list these on the Fuel Calculator page to shar
 
 I haven't gone this route as they always seemed over the top for non pit-stop races and simple 1-stop races.  Though they are cool...
 
-http://groeneweg.info/fuel-buddy/
-
-http://iracingtools.com/ifuel-live/
+http://groeneweg.info/fuel-buddy/  
+https://boxthislap.org/voice-fuel-calculator/  
+http://iracingtools.com/ifuel-live/  
 
 Some interesting open thinking about putting a strategy together (especially in the vein of a multi-stop strategy)
 
